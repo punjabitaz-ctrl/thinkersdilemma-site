@@ -17,10 +17,10 @@ window.TD_CONTENT = {
     established: "MMXXVI",
     questions: "Who benefits? · Who pays? · Who decides?",
 
-    issueNo: "020",
+    issueNo: "022",
     issueLabel: "The DEI Rollback",
     dateLine: "Tuesday · June 30 · 2026",
-    volume: "Vol. I · No. 020",
+    volume: "Vol. I · No. 022",
     datelineCenter: "Technology, culture, diaspora — <b>asked in good faith</b>",
     readers: 1840,
     liveLabel: "New essay this week",
@@ -31,8 +31,8 @@ window.TD_CONTENT = {
     ],
 
     ticker: [
-      { text: "Open Source vs. Closed AI", star: true },
-      { text: "New essay · October 8, 2026", hot: true },
+      { text: "Why Institutions Fail", star: true },
+      { text: "New essay · October 13, 2026", hot: true },
       { text: "Who benefits?" },
       { text: "Who pays?", star: true },
       { text: "Who decides?" },
@@ -45,7 +45,7 @@ window.TD_CONTENT = {
       blurb: "A newsletter and podcast at the intersection of technology, culture, diaspora experience, and systems thinking. For people who refuse comfortable answers.",
       columns: [
         { title: "Read", links: [
-          { label: "Latest essay", href: "essay-020.html" },
+          { label: "Latest essay", href: "essay-022.html" },
           { label: "All essays", href: "essays.html" },
           { label: "Subscribe free", href: "index.html#subscribe" },
           { label: "Archive", href: "archive.html" },
@@ -71,20 +71,20 @@ window.TD_CONTENT = {
   /* ---- HOMEPAGE ---------------------------------------------------- */
   home: {
     /* @gen:lead */ lead: {
-      kickerTag: "The lead · Technology",
-      kickerCat: "Technology",
-      titleHtml: "Open Source vs. Closed AI",
-      dek: "The Battle for the Cognitive Infrastructure of the 21st Century",
-      byline: "By <b>Taz Punjabi</b> &nbsp;·&nbsp; October 8, 2026",
-      plateLabel: "Essay", plateNum: "020", plateName: "Open Source vs. Closed AI",
-      plateSub: "Filed 10 · 08 · 26",
-      href: "essay-020.html"
+      kickerTag: "The lead · Power & systems",
+      kickerCat: "Power & systems",
+      titleHtml: "Why Institutions Fail",
+      dek: "A Theory of Institutional Entropy",
+      byline: "By <b>Taz Punjabi</b> &nbsp;·&nbsp; October 13, 2026",
+      plateLabel: "Essay", plateNum: "022", plateName: "Why Institutions Fail",
+      plateSub: "Filed 10 · 13 · 26",
+      href: "essay-022.html"
     } /* @end:lead */,
 
     /* @gen:excerpt */ excerpt: [
-      "Somewhere this week, a frontier model trained by a closed lab representing tens of billions of dollars in compute, talent, and curated data sat behind a proprietary API, metering access by the token. The same week, a research consortium released open weights on Hugging Face that approximated ninety percent of that model’s capability and could be run on a single workstation with modest VRAM. This is not merely a developer tools story.",
-      "The question of who can see, modify, and run AI models is a question about democratic access to the cognitive infrastructure of the next century. The architecture decides who gets to participate in the new economy, and by October 2026, that decision is no longer theoretical. It is being written in boardrooms, courts, and sovereign data centers worldwide.",
-      "The vocabulary needs to be precise because the political claims built on it are not. In traditional software, “open source” means you can read, modify, and redistribute the code under a permissive license. In AI, the terrain is more layered, and regulatory frameworks have begun to formalize these distinctions: <a class=\"jump\" href=\"essay-020.html\">Read the full essay</a>"
+      "There is a pattern one notices once and cannot unsee. A university, founded to transmit knowledge, begins optimizing for rankings and endowment size. A regulatory agency, created to protect the public, begins optimizing to avoid the litigation that follows approval. A church, built around spiritual community, begins optimizing for institutional continuity as attendance declines. A political party, organized to represent people, begins organizing around donor coalitions and primary survival.",
+      "Each institution begins by serving a mission. Each, on a different clock, begins serving itself. This phenomenon is not primarily a matter of individual corruption or bad actors . It is a structural inevitability and a predictable trajectory of institutional entropy. To understand why the world’s most vital structures eventually hollow out, we must move beyond the morality of individuals and examine the mechanics of the systems they inhabit.",
+      "To theorize institutional failure, we must first map the arc of institutional life. Sociologically, this follows a pattern of increasing complexity and decreasing mission-alignment, a process Max Weber described as the iron cage of bureaucracy. <a class=\"jump\" href=\"essay-022.html\">Read the full essay</a>"
     ] /* @end:excerpt */,
 
     quote: {
@@ -101,7 +101,19 @@ window.TD_CONTENT = {
 
   /* ---- ESSAYS (real posts, newest first) --------------------------- */
   essays: [
-    { no: "020", cat: "technology", catLabel: "The lead · Technology", lead: true,
+    { no: "022", cat: "power", catLabel: "The lead · Power & systems", lead: true,
+      titleHtml: "Why Institutions Fail",
+      dek: "A Theory of Institutional Entropy",
+      readMin: 9, date: "October 13, 2026", dateShort: "10 · 13 · 26", year: "2026", type: "Essay",
+      localHref: "essay-022.html", href: "https://thinkersdilemma.substack.com/p/why-institutions-fail" },
+
+    { no: "021", cat: "technology",
+      titleHtml: "The Digital Sovereignty Project 2026!",
+      dek: "America will grade it’s governments - one state at a time!",
+      readMin: 3, date: "October 10, 2026", dateShort: "10 · 10 · 26", year: "2026", type: "Essay",
+      localHref: "essay-021.html", href: "https://thinkersdilemma.substack.com/p/the-digital-sovereignty-project-2026" },
+
+    { no: "020", cat: "technology",
       titleHtml: "Open Source vs. Closed AI",
       dek: "The Battle for the Cognitive Infrastructure of the 21st Century",
       readMin: 9, date: "October 8, 2026", dateShort: "10 · 08 · 26", year: "2026", type: "Essay",
@@ -245,10 +257,10 @@ window.TD_CONTENT = {
   /* ---- PAGE INTROS ------------------------------------------------- */
   pages: {
     essays: {
-      /* @gen:essays-count */ kicker: "Written inquiry", kickerMuted: "20 essays · 2026",
+      /* @gen:essays-count */ kicker: "Written inquiry", kickerMuted: "22 essays · 2026",
       titleHtml: "Essays",
-      dek: "20 essays on technology, culture, diaspora experience, and systems thinking — asking the questions that follow us around.",
-      sideBig: "20", sideLabelHtml: "Essays published<br>since May 2026" /* @end:essays-count */
+      dek: "22 essays on technology, culture, diaspora experience, and systems thinking — asking the questions that follow us around.",
+      sideBig: "22", sideLabelHtml: "Essays published<br>since May 2026" /* @end:essays-count */
     },
     episodes: {
       kicker: "Podcast companion", kickerMuted: "Free to listen",
