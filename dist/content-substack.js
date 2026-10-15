@@ -17,10 +17,10 @@ window.TD_CONTENT = {
     established: "MMXXVI",
     questions: "Who benefits? · Who pays? · Who decides?",
 
-    issueNo: "022",
+    issueNo: "023",
     issueLabel: "The DEI Rollback",
     dateLine: "Tuesday · June 30 · 2026",
-    volume: "Vol. I · No. 022",
+    volume: "Vol. I · No. 023",
     datelineCenter: "Technology, culture, diaspora — <b>asked in good faith</b>",
     readers: 1840,
     liveLabel: "New essay this week",
@@ -31,8 +31,8 @@ window.TD_CONTENT = {
     ],
 
     ticker: [
-      { text: "Why Institutions Fail", star: true },
-      { text: "New essay · October 13, 2026", hot: true },
+      { text: "The Code-Switching Tax", star: true },
+      { text: "New essay · October 15, 2026", hot: true },
       { text: "Who benefits?" },
       { text: "Who pays?", star: true },
       { text: "Who decides?" },
@@ -45,7 +45,7 @@ window.TD_CONTENT = {
       blurb: "A newsletter and podcast at the intersection of technology, culture, diaspora experience, and systems thinking. For people who refuse comfortable answers.",
       columns: [
         { title: "Read", links: [
-          { label: "Latest essay", href: "essay-022.html" },
+          { label: "Latest essay", href: "essay-023.html" },
           { label: "All essays", href: "essays.html" },
           { label: "Subscribe free", href: "index.html#subscribe" },
           { label: "Archive", href: "archive.html" },
@@ -73,18 +73,18 @@ window.TD_CONTENT = {
     /* @gen:lead */ lead: {
       kickerTag: "The lead · Power & systems",
       kickerCat: "Power & systems",
-      titleHtml: "Why Institutions Fail",
-      dek: "A Theory of Institutional Entropy",
-      byline: "By <b>Taz Punjabi</b> &nbsp;·&nbsp; October 13, 2026",
-      plateLabel: "Essay", plateNum: "022", plateName: "Why Institutions Fail",
-      plateSub: "Filed 10 · 13 · 26",
-      href: "essay-022.html"
+      titleHtml: "The Code-Switching Tax",
+      dek: "Accounting for the Hidden Labor of Fitting In",
+      byline: "By <b>Taz Punjabi</b> &nbsp;·&nbsp; October 15, 2026",
+      plateLabel: "Essay", plateNum: "023", plateName: "The Code-Switching Tax",
+      plateSub: "Filed 10 · 15 · 26",
+      href: "essay-023.html"
     } /* @end:lead */,
 
     /* @gen:excerpt */ excerpt: [
-      "There is a pattern one notices once and cannot unsee. A university, founded to transmit knowledge, begins optimizing for rankings and endowment size. A regulatory agency, created to protect the public, begins optimizing to avoid the litigation that follows approval. A church, built around spiritual community, begins optimizing for institutional continuity as attendance declines. A political party, organized to represent people, begins organizing around donor coalitions and primary survival.",
-      "Each institution begins by serving a mission. Each, on a different clock, begins serving itself. This phenomenon is not primarily a matter of individual corruption or bad actors . It is a structural inevitability and a predictable trajectory of institutional entropy. To understand why the world’s most vital structures eventually hollow out, we must move beyond the morality of individuals and examine the mechanics of the systems they inhabit.",
-      "To theorize institutional failure, we must first map the arc of institutional life. Sociologically, this follows a pattern of increasing complexity and decreasing mission-alignment, a process Max Weber described as the iron cage of bureaucracy. <a class=\"jump\" href=\"essay-022.html\">Read the full essay</a>"
+      "Before a client meeting, the voice flattens slightly into the approved corporate register. The casual slang used over the weekend recedes; the reference shifts from the local cricket match to a generic football headline. The hand gestures contract, adopting the acceptable, low key presentation of ‘professionalism.’ The natural hairstyle is adjusted, or a cultural adornment, cultural icons are temporarily removed and placed aside.",
+      "None of this performed modulation is hidden behavior; it is enacted in plain sight, by millions of professionals across global industries. None of it is free. The cost is paid silently, drawn from cognitive bandwidth, emotional energy, and sustained low grade exhaustion and it is rarely named.",
+      "We argue that code switching is not a neutral act of social adaptation; it is measurable cognitive and emotional labor. This effort constitutes a “tax” on the self, which is levied disproportionately by people whose default or authentic selves are coded as ‘other’ in professional spaces. The accounting for this tax must become visible. <a class=\"jump\" href=\"essay-023.html\">Read the full essay</a>"
     ] /* @end:excerpt */,
 
     quote: {
@@ -101,7 +101,13 @@ window.TD_CONTENT = {
 
   /* ---- ESSAYS (real posts, newest first) --------------------------- */
   essays: [
-    { no: "022", cat: "power", catLabel: "The lead · Power & systems", lead: true,
+    { no: "023", cat: "power", catLabel: "The lead · Power & systems", lead: true,
+      titleHtml: "The Code-Switching Tax",
+      dek: "Accounting for the Hidden Labor of Fitting In",
+      readMin: 8, date: "October 15, 2026", dateShort: "10 · 15 · 26", year: "2026", type: "Essay",
+      localHref: "essay-023.html", href: "https://thinkersdilemma.substack.com/p/the-code-switching-tax" },
+
+    { no: "022", cat: "power",
       titleHtml: "Why Institutions Fail",
       dek: "A Theory of Institutional Entropy",
       readMin: 9, date: "October 13, 2026", dateShort: "10 · 13 · 26", year: "2026", type: "Essay",
@@ -257,10 +263,10 @@ window.TD_CONTENT = {
   /* ---- PAGE INTROS ------------------------------------------------- */
   pages: {
     essays: {
-      /* @gen:essays-count */ kicker: "Written inquiry", kickerMuted: "22 essays · 2026",
+      /* @gen:essays-count */ kicker: "Written inquiry", kickerMuted: "23 essays · 2026",
       titleHtml: "Essays",
-      dek: "22 essays on technology, culture, diaspora experience, and systems thinking — asking the questions that follow us around.",
-      sideBig: "22", sideLabelHtml: "Essays published<br>since May 2026" /* @end:essays-count */
+      dek: "23 essays on technology, culture, diaspora experience, and systems thinking — asking the questions that follow us around.",
+      sideBig: "23", sideLabelHtml: "Essays published<br>since May 2026" /* @end:essays-count */
     },
     episodes: {
       kicker: "Podcast companion", kickerMuted: "Free to listen",
