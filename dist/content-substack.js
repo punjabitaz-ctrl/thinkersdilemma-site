@@ -17,10 +17,10 @@ window.TD_CONTENT = {
     established: "MMXXVI",
     questions: "Who benefits? · Who pays? · Who decides?",
 
-    issueNo: "023",
+    issueNo: "026",
     issueLabel: "The DEI Rollback",
     dateLine: "Tuesday · June 30 · 2026",
-    volume: "Vol. I · No. 023",
+    volume: "Vol. I · No. 026",
     datelineCenter: "Technology, culture, diaspora — <b>asked in good faith</b>",
     readers: 1840,
     liveLabel: "New essay this week",
@@ -31,8 +31,8 @@ window.TD_CONTENT = {
     ],
 
     ticker: [
-      { text: "The Code-Switching Tax", star: true },
-      { text: "New essay · October 15, 2026", hot: true },
+      { text: "The Mediterranean Model", star: true },
+      { text: "New essay · October 27, 2026", hot: true },
       { text: "Who benefits?" },
       { text: "Who pays?", star: true },
       { text: "Who decides?" },
@@ -45,7 +45,7 @@ window.TD_CONTENT = {
       blurb: "A newsletter and podcast at the intersection of technology, culture, diaspora experience, and systems thinking. For people who refuse comfortable answers.",
       columns: [
         { title: "Read", links: [
-          { label: "Latest essay", href: "essay-023.html" },
+          { label: "Latest essay", href: "essay-026.html" },
           { label: "All essays", href: "essays.html" },
           { label: "Subscribe free", href: "index.html#subscribe" },
           { label: "Archive", href: "archive.html" },
@@ -73,18 +73,18 @@ window.TD_CONTENT = {
     /* @gen:lead */ lead: {
       kickerTag: "The lead · Power & systems",
       kickerCat: "Power & systems",
-      titleHtml: "The Code-Switching Tax",
-      dek: "Accounting for the Hidden Labor of Fitting In",
-      byline: "By <b>Taz Punjabi</b> &nbsp;·&nbsp; October 15, 2026",
-      plateLabel: "Essay", plateNum: "023", plateName: "The Code-Switching Tax",
-      plateSub: "Filed 10 · 15 · 26",
-      href: "essay-023.html"
+      titleHtml: "The Mediterranean Model",
+      dek: "Why Europeans Live Better With Less",
+      byline: "By <b>Taz Punjabi</b> &nbsp;·&nbsp; October 27, 2026",
+      plateLabel: "Essay", plateNum: "026", plateName: "The Mediterranean Model",
+      plateSub: "Filed 10 · 27 · 26",
+      href: "essay-026.html"
     } /* @end:lead */,
 
     /* @gen:excerpt */ excerpt: [
-      "Before a client meeting, the voice flattens slightly into the approved corporate register. The casual slang used over the weekend recedes; the reference shifts from the local cricket match to a generic football headline. The hand gestures contract, adopting the acceptable, low key presentation of ‘professionalism.’ The natural hairstyle is adjusted, or a cultural adornment, cultural icons are temporarily removed and placed aside.",
-      "None of this performed modulation is hidden behavior; it is enacted in plain sight, by millions of professionals across global industries. None of it is free. The cost is paid silently, drawn from cognitive bandwidth, emotional energy, and sustained low grade exhaustion and it is rarely named.",
-      "We argue that code switching is not a neutral act of social adaptation; it is measurable cognitive and emotional labor. This effort constitutes a “tax” on the self, which is levied disproportionately by people whose default or authentic selves are coded as ‘other’ in professional spaces. The accounting for this tax must become visible. <a class=\"jump\" href=\"essay-023.html\">Read the full essay</a>"
+      "The most jarring contradiction in modern American life is not one of economic failure, but of mismatched metrics. By Gross Domestic Product (GDP) or quarterly earnings, the United States remains a global financial leader. However, when we examine alternative data, such as the OECD’s surveys on subjective well being, longitudinal longevity studies, and social mobility analyses, a profound narrative gap emerges. Despite enormous individual wealth, Americans report rates of loneliness, isolation, and chronic stress significantly higher than their counterparts in countries with substantially smaller economies.",
+      "The Mediterranean model is often mistakenly understood as a singular lifestyle or the product of low ambition. The reality is that Italy, Spain, Portugal, France, and Greece are diverse nations grappling with unique political systems and local pathologies. Yet, they share consistent practices and cultural values that American efficiency culture systematically dismisses as inefficiency.",
+      "These include the extended meal, the mandated afternoon pause, the pedestrian city structure, multi generational kinship networks, and the fundamental understanding that life is defined not by a checklist of achievements, but by the sustained rhythm of presence . <a class=\"jump\" href=\"essay-026.html\">Read the full essay</a>"
     ] /* @end:excerpt */,
 
     quote: {
@@ -101,7 +101,25 @@ window.TD_CONTENT = {
 
   /* ---- ESSAYS (real posts, newest first) --------------------------- */
   essays: [
-    { no: "023", cat: "power", catLabel: "The lead · Power & systems", lead: true,
+    { no: "026", cat: "power", catLabel: "The lead · Power & systems", lead: true,
+      titleHtml: "The Mediterranean Model",
+      dek: "Why Europeans Live Better With Less",
+      readMin: 6, date: "October 27, 2026", dateShort: "10 · 27 · 26", year: "2026", type: "Essay",
+      localHref: "essay-026.html", href: "https://thinkersdilemma.substack.com/p/the-mediterranean-model" },
+
+    { no: "025", cat: "power",
+      titleHtml: "The Global South is Tired of being a case study!",
+      dek: "The Geography of Innovation is Shifting",
+      readMin: 10, date: "October 23, 2026", dateShort: "10 · 23 · 26", year: "2026", type: "Essay",
+      localHref: "essay-025.html", href: "https://thinkersdilemma.substack.com/p/the-global-south-is-tired-of-being" },
+
+    { no: "024", cat: "power",
+      titleHtml: "Certainty Is the Enemy of Wisdom",
+      dek: "The Calibration Crisis in an Age of Conviction",
+      readMin: 10, date: "October 20, 2026", dateShort: "10 · 20 · 26", year: "2026", type: "Essay",
+      localHref: "essay-024.html", href: "https://thinkersdilemma.substack.com/p/certainty-is-the-enemy-of-wisdom" },
+
+    { no: "023", cat: "power",
       titleHtml: "The Code-Switching Tax",
       dek: "Accounting for the Hidden Labor of Fitting In",
       readMin: 8, date: "October 15, 2026", dateShort: "10 · 15 · 26", year: "2026", type: "Essay",
@@ -263,10 +281,10 @@ window.TD_CONTENT = {
   /* ---- PAGE INTROS ------------------------------------------------- */
   pages: {
     essays: {
-      /* @gen:essays-count */ kicker: "Written inquiry", kickerMuted: "23 essays · 2026",
+      /* @gen:essays-count */ kicker: "Written inquiry", kickerMuted: "26 essays · 2026",
       titleHtml: "Essays",
-      dek: "23 essays on technology, culture, diaspora experience, and systems thinking — asking the questions that follow us around.",
-      sideBig: "23", sideLabelHtml: "Essays published<br>since May 2026" /* @end:essays-count */
+      dek: "26 essays on technology, culture, diaspora experience, and systems thinking — asking the questions that follow us around.",
+      sideBig: "26", sideLabelHtml: "Essays published<br>since May 2026" /* @end:essays-count */
     },
     episodes: {
       kicker: "Podcast companion", kickerMuted: "Free to listen",
