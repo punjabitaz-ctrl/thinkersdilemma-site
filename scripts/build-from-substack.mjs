@@ -161,6 +161,12 @@ ${p.image ? `<meta property="og:image" content="${esc(p.image)}">` : ""}
   .art-foot .who .n{font:500 italic 22px/1 var(--serif);}
   .art-foot .who .d{font:400 14px/1.5 var(--sans);color:var(--ink-2);margin-top:4px;}
 </style>
+<!-- Privacy-friendly analytics by Plausible -->
+<script async src="https://plausible.io/js/pa-RayP8-Kt-mjbDTQz0Oklb.js"></script>
+<script>
+  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+  plausible.init()
+</script>
 </head>
 <body class="paper-grain" data-page="article">
 
