@@ -13,6 +13,9 @@ A static site hosted on **GitHub Pages**, fed by the Substack feed.
   No server, no rebuild needed — publish on Substack and new posts appear.
 - **`dist/render.js`** renders the data into each page's `[data-render]` slots;
   **`dist/site.js`** handles interaction (theme, filtering, forms).
+- **Analytics:** the Plausible snippet sits at the end of `<head>` on every public
+  page (not the two studio pages). New essay pages get it from the template in
+  `scripts/build-from-substack.mjs`, so keep it there too.
 
 ## Pages (`dist/`)
 
