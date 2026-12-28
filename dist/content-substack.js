@@ -59,6 +59,7 @@ window.TD_CONTENT = {
         ]},
         { title: "Connect", links: [
           { label: "About", href: "about.html" },
+          { label: "About Taz", href: "https://tazabbas.com/about" },
           { label: "Substack", href: "https://thinkersdilemma.substack.com" },
           { label: "Podcast Coming Soon", note: true },
           { label: "Contact", href: "mailto:hello@thinkersdilemma.com" }
